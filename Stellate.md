@@ -2,5 +2,5 @@
 
 **Connections:**
 
-Purkinje:<br>
+[Purkinje](https://github.com/rctn/pseudocerebellum/wiki/Purkinje):<br>
 FO,FI: 3, 26
