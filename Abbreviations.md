@@ -1,9 +1,9 @@
 Following are abbreviations used in the pages about each source (cell or region).
 
-target per source: - Fan-out (FO)
+*FO* - Fan-out (target per source).
 
-source per target: - Fan-in (FI)
+*FI* - Fan-in (source per target)
 
-DCN: Deep Cerebellar Nucleus
+*DCN* - Deep Cerebellar Nucleus
 
-"Connections" means *output* connections
+*Connections* - *output* connections
