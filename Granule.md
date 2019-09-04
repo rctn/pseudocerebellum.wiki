@@ -1,5 +1,5 @@
 Cell type: Granule<br>
-# cells: 2.2 x 10^9
+\# cells: 2.2 x 10^9
 
 Connections:<br>
 Name: parallel fibers (PF)
