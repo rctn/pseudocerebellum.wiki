@@ -13,5 +13,5 @@ FO,FI: ?, 3.6x10^3
 [Purkinje](https://github.com/rctn/pseudocerebellum/wiki/Purkinje):<br>
 FO,FI: 200x10^3, 8.5x10^4
 
-[Basket]:(https://github.com/rctn/pseudocerebellum/wiki/Basket)<br>
+[Basket](https://github.com/rctn/pseudocerebellum/wiki/Basket):<br>
 FO,FI: ?, 3.7x10^3
