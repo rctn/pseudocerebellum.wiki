@@ -4,14 +4,14 @@ Cell type: Granule<br>
 Connections:<br>
 Name: parallel fibers (PF)
  
-Golgi<br>
+[Golgi](https://github.com/rctn/pseudocerebellum/wiki/Golgi)<br>
 FO,FI: ?, 5.2x10^3
 
-Stellate:<br>
+[Stellate](https://github.com/rctn/pseudocerebellum/wiki/Stellate):<br>
 FO,FI: ?, 3.6x10^3
 
-Purkinje:<br>
+[Purkinje](https://github.com/rctn/pseudocerebellum/wiki/Purkinje):<br>
 FO,FI: 200x10^3, 8.5x10^4
 
-Basket:<br>
+[Basket]:(https://github.com/rctn/pseudocerebellum/wiki/Basket)<br>
 FO,FI: ?, 3.7x10^3
