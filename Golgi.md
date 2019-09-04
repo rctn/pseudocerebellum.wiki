@@ -2,8 +2,8 @@
 
 **Connections:**
 
-Granule<br>
+[Granule](https://github.com/rctn/pseudocerebellum/wiki/Granule)<br>
 FO,FI: 5.2x10^3,?
 
-Basket:<br>
+[Basket](https://github.com/rctn/pseudocerebellum/wiki/Basket):<br>
 FO,FI: ?,?
